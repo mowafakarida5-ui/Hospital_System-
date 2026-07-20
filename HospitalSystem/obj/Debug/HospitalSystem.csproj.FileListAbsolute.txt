@@ -1,0 +1,9 @@
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.exe.config
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.exe
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.pdb
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.csproj.AssemblyReference.cache
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.Properties.Resources.resources
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.csproj.GenerateResource.cache
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.csproj.CoreCompileInputs.cache
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.exe
+C:\Users\hadya\source\repos\HospitalSystem\HospitalSystem\obj\Debug\HospitalSystem.pdb
